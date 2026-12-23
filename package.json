@@ -176,7 +176,7 @@
     "typescript": "5.8.3",
     "typescript-eslint": "8.32.1",
     "yaml": "2.8.0",
-    "yeoman-environment": "5.0.0-beta.0",
+    "yeoman-environment": "8.12.0",
     "yeoman-generator": "8.0.0-beta.2"
   },
   "devDependencies": {
