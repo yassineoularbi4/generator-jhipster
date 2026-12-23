@@ -199,7 +199,7 @@
     "open-cli": "8.0.0",
     "prettier2": "npm:prettier@2.8.8",
     "rimraf": "6.0.1",
-    "sinon": "20.0.0",
+    "sinon": "22.1.0",
     "sinon-chai": "4.0.0",
     "yeoman-test": "10.1.1"
   },
